@@ -193,7 +193,7 @@ h2 { margin-bottom: 20px; font-size: clamp(30px, 3.2vw, 40px); }
 .member-photo::before { position: absolute; inset: -18px 18px 18px -18px; z-index: -1; background: var(--paper-deep); content: ""; }
 .member-photo img { width: 100%; aspect-ratio: 0.9; object-fit: cover; object-position: center 20%; filter: saturate(0.82); }
 .member-role { grid-column: 1; margin: 0 0 8px; color: var(--coral); font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.07em; text-transform: uppercase; }
-.member-details h2 { grid-column: 1; grid-row: 2 / span 4; margin: 0; font-size: 24px; line-height: 1.08; }
+.member-details h2 { grid-column: 1; grid-row: 2 / span 4; margin: 0; font-size: 20px; line-height: 1.12; }
 .member-details > p:not(.member-role) { grid-column: 2; max-width: 660px; margin-bottom: 10px; color: var(--ink-soft); }
 .member-links { grid-column: 2; display: flex; flex-wrap: wrap; gap: 22px; margin-top: 8px; }
 .growing-team { padding-block: 60px; background: var(--paper-deep); }
@@ -241,7 +241,7 @@ h2 { margin-bottom: 20px; font-size: clamp(30px, 3.2vw, 40px); }
 .paper-list > a { display: grid; grid-template-columns: 0.32fr 1fr auto; gap: 38px; min-height: 124px; align-items: center; border-bottom: 1px solid var(--line); transition: padding 180ms ease; }
 .paper-list > a:hover { padding-inline: 14px; }
 .paper-year { color: var(--coral); font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; }
-.paper-list h3 { max-width: 760px; margin-bottom: 7px; font-size: 18px; line-height: 1.22; }
+.paper-list h3 { max-width: 760px; margin-bottom: 7px; font-family: var(--font-mono); font-size: 16px; font-weight: 700; line-height: 1.32; letter-spacing: -0.02em; }
 .paper-list p { margin-bottom: 0; color: var(--ink-soft); font-size: 13px; }
 .paper-arrow { font-size: 20px; }
 .all-publications { display: flex; align-items: center; justify-content: flex-end; gap: 12px; margin-top: 26px; }
@@ -364,7 +364,7 @@ h2 { margin-bottom: 20px; font-size: clamp(30px, 3.2vw, 40px); }
   .question-grid p:nth-child(2n) { padding-left: 0; border-left: 0; }
   .member-feature, .growing-grid { grid-template-columns: 1fr; gap: 48px; }
   .members { padding-bottom: 52px; }
-  .member-details h2 { font-size: 23px; }
+  .member-details h2 { font-size: 19px; }
   .growing-grid > div:last-child { padding-top: 0; }
   .growing-team { padding-block: 48px; }
   .culture-grid { grid-template-columns: 1fr; }
