@@ -1,18 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58 34" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 52" role="img" aria-labelledby="title">
   <title id="title">Meisner Lab</title>
-  <rect width="58" height="34" rx="5" fill="#132b35" />
-  <g fill="none" stroke="#fffcf5" stroke-linecap="square" stroke-linejoin="miter" stroke-width="2">
-    <path d="M7 23V11l5 7 5-7v12" />
-    <path d="M21 11v12h7" />
+  <g fill="none" stroke="#102f67" stroke-linecap="round" stroke-linejoin="miter" stroke-width="2.6">
+    <path d="M8 45V8l23 23L51 8v36h25" />
+    <path d="M15 49V20l16 16 14-16v25" />
+    <path d="M57 39h23" />
   </g>
-  <path d="M28 23h4" fill="none" stroke="#477da8" stroke-width="1.5" />
-  <rect x="31" y="21.5" width="3" height="3" rx="0.5" fill="#477da8" />
-  <g fill="none" stroke-width="1.2">
-    <path d="M37 6c15 4 15 18 0 22" stroke="#b9d9ee" />
-    <path d="M50 6c-15 4-15 18 0 22" stroke="#8fa895" />
-    <path d="M40 9h7M39 14h9M39 20h9M40 25h7" stroke="#fffcf5" stroke-opacity="0.68" />
+  <g fill="#f5f2e9" stroke="#102f67" stroke-width="2.3">
+    <circle cx="8" cy="8" r="2.5" />
+    <circle cx="8" cy="45" r="2.5" />
+    <circle cx="15" cy="49" r="2.5" />
+    <circle cx="45" cy="45" r="2.5" />
+    <circle cx="76" cy="44" r="2.5" />
+    <circle cx="80" cy="39" r="2.5" />
   </g>
-  <circle cx="37" cy="6" r="1.5" fill="#b9d9ee" />
-  <circle cx="50" cy="17" r="1.5" fill="#8fa895" />
-  <circle cx="37" cy="28" r="1.5" fill="#477da8" />
+  <g fill="none" stroke-linecap="round">
+    <path d="M57 9c13 5 13 20 0 29" stroke="#78a8cf" stroke-width="2.1" />
+    <path d="M69 9c-13 5-13 20 0 29" stroke="#8fa895" stroke-width="2.1" />
+    <path d="M59 12h8" stroke="#8fa895" stroke-width="1.5" />
+    <path d="M57 18h12" stroke="#78a8cf" stroke-width="1.5" />
+    <path d="M57 25h12" stroke="#8fa895" stroke-width="1.5" />
+    <path d="M58 32h10" stroke="#78a8cf" stroke-width="1.5" />
+  </g>
 </svg>

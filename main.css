@@ -28,11 +28,11 @@ p, h1, h2, h3, blockquote { margin-top: 0; }
 .wordmark { display: inline-flex; align-items: center; gap: 12px; font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: -0.04em; }
 .wordmark-mark {
   display: block;
-  width: 58px;
-  height: 34px;
-  flex: 0 0 58px;
+  width: 62px;
+  height: 38px;
+  flex: 0 0 62px;
   overflow: hidden;
-  background: url("favicon.svg") center / contain no-repeat;
+  background: url("favicon.svg?v=3") center / contain no-repeat;
   font-size: 0;
 }
 .main-nav { display: flex; align-items: center; gap: 28px; }
