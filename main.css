@@ -187,6 +187,7 @@ h2 { margin-bottom: 20px; font-size: clamp(30px, 3.2vw, 40px); }
 
 .people-hero { padding-bottom: 48px; }
 .members { padding-bottom: 70px; }
+.current-members { padding-bottom: 32px; }
 .members > .section-index { margin-bottom: 16px; }
 .member-feature { display: grid; grid-template-columns: 0.72fr 1fr; gap: clamp(50px, 8vw, 110px); align-items: center; }
 .member-photo { position: relative; }
@@ -216,7 +217,7 @@ h2 { margin-bottom: 20px; font-size: clamp(30px, 3.2vw, 40px); }
 .tool-card { min-height: 270px; padding: 26px; border-right: 1px solid rgba(255, 255, 255, 0.22); border-bottom: 1px solid rgba(255, 255, 255, 0.22); transition: background-color 180ms ease; }
 .tool-card:hover { background: rgba(255, 255, 255, 0.06); }
 .tool-card.featured { grid-row: span 2; min-height: 540px; display: flex; flex-direction: column; justify-content: flex-end; background: var(--coral); }
-.tool-top { display: flex; justify-content: space-between; margin-bottom: 52px; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; }
+.tool-top { display: flex; justify-content: space-between; margin-bottom: 24px; font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; }
 .tool-card.featured .tool-top { margin-bottom: auto; }
 .tool-card h2 { margin-bottom: 14px; font-size: clamp(25px, 2.7vw, 34px); }
 .tool-card p { max-width: 510px; color: rgba(255, 255, 255, 0.66); }
@@ -225,6 +226,9 @@ h2 { margin-bottom: 20px; font-size: clamp(30px, 3.2vw, 40px); }
 .private-tool:hover { background: transparent; }
 .tool-tags { margin-top: 18px; }
 .tool-tags span { border-color: rgba(255, 255, 255, 0.3); }
+.tool-paper-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 22px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.3); }
+.tool-paper-links a { color: var(--white); font-size: 13px; font-weight: 500; text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.5); text-underline-offset: 4px; }
+.tool-paper-links a:hover, .tool-paper-links a:focus-visible { text-decoration-color: currentColor; }
 .other-tools-heading { display: flex; align-items: center; justify-content: space-between; gap: 30px; margin-top: 54px; margin-bottom: 20px; }
 .other-tools-heading .section-index { color: var(--coral-light); }
 .other-tools-list { border-top: 1px solid rgba(255, 255, 255, 0.22); }
@@ -364,6 +368,7 @@ h2 { margin-bottom: 20px; font-size: clamp(30px, 3.2vw, 40px); }
   .question-grid p:nth-child(2n) { padding-left: 0; border-left: 0; }
   .member-feature, .growing-grid { grid-template-columns: 1fr; gap: 48px; }
   .members { padding-bottom: 52px; }
+  .current-members { padding-bottom: 32px; }
   .member-details h2 { font-size: 19px; }
   .growing-grid > div:last-child { padding-top: 0; }
   .growing-team { padding-block: 48px; }
